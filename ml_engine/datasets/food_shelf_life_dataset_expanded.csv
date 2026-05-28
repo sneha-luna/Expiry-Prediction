@@ -1,0 +1,130 @@
+product_type,storage_type,days_since_purchase,original_shelf_life,label
+Milk,fridge,1,7,Fresh
+Milk,fridge,3,7,Fresh
+Milk,fridge,5,7,Expiring Soon
+Milk,fridge,7,7,Expired
+Milk,fridge,9,7,Expired
+Yogurt,fridge,2,14,Fresh
+Yogurt,fridge,7,14,Fresh
+Yogurt,fridge,12,14,Expiring Soon
+Yogurt,fridge,15,14,Expired
+Cheese,fridge,5,30,Fresh
+Cheese,fridge,15,30,Fresh
+Cheese,fridge,25,30,Expiring Soon
+Cheese,fridge,35,30,Expired
+Paneer,fridge,1,6,Fresh
+Paneer,fridge,3,6,Fresh
+Paneer,fridge,5,6,Expiring Soon
+Paneer,fridge,8,6,Expired
+Butter,fridge,10,60,Fresh
+Butter,fridge,30,60,Fresh
+Butter,fridge,50,60,Expiring Soon
+Butter,fridge,65,60,Expired
+Tomato,room_temperature,1,5,Fresh
+Tomato,room_temperature,3,5,Fresh
+Tomato,room_temperature,4,5,Expiring Soon
+Tomato,room_temperature,7,5,Expired
+Onion,room_temperature,5,30,Fresh
+Onion,room_temperature,15,30,Fresh
+Onion,room_temperature,25,30,Expiring Soon
+Onion,room_temperature,35,30,Expired
+Potato,room_temperature,7,45,Fresh
+Potato,room_temperature,25,45,Fresh
+Potato,room_temperature,40,45,Expiring Soon
+Potato,room_temperature,50,45,Expired
+Apple,room_temperature,3,14,Fresh
+Apple,room_temperature,7,14,Fresh
+Apple,room_temperature,12,14,Expiring Soon
+Apple,room_temperature,16,14,Expired
+Banana,room_temperature,2,7,Fresh
+Banana,room_temperature,4,7,Fresh
+Banana,room_temperature,6,7,Expiring Soon
+Banana,room_temperature,9,7,Expired
+Orange,room_temperature,5,21,Fresh
+Orange,room_temperature,12,21,Fresh
+Orange,room_temperature,18,21,Expiring Soon
+Orange,room_temperature,25,21,Expired
+Carrot,room_temperature,10,60,Fresh
+Carrot,room_temperature,30,60,Fresh
+Carrot,room_temperature,50,60,Expiring Soon
+Carrot,room_temperature,65,60,Expired
+Spinach,fridge,1,7,Fresh
+Spinach,fridge,3,7,Fresh
+Spinach,fridge,6,7,Expiring Soon
+Spinach,fridge,9,7,Expired
+Lettuce,fridge,1,4,Fresh
+Lettuce,fridge,2,4,Fresh
+Lettuce,fridge,3,4,Expiring Soon
+Lettuce,fridge,5,4,Expired
+Broccoli,fridge,2,10,Fresh
+Broccoli,fridge,6,10,Fresh
+Broccoli,fridge,9,10,Expiring Soon
+Broccoli,fridge,12,10,Expired
+Cauliflower,fridge,3,14,Fresh
+Cauliflower,fridge,8,14,Fresh
+Cauliflower,fridge,12,14,Expiring Soon
+Cauliflower,fridge,16,14,Expired
+Peas,freezer,5,25,Fresh
+Peas,freezer,12,25,Fresh
+Peas,freezer,20,25,Expiring Soon
+Peas,freezer,30,25,Expired
+Corn,freezer,8,30,Fresh
+Corn,freezer,15,30,Fresh
+Corn,freezer,25,30,Expiring Soon
+Corn,freezer,35,30,Expired
+Beans,freezer,10,35,Fresh
+Beans,freezer,20,35,Fresh
+Beans,freezer,30,35,Expiring Soon
+Beans,freezer,40,35,Expired
+Fish,freezer,3,45,Fresh
+Fish,freezer,20,45,Fresh
+Fish,freezer,40,45,Expiring Soon
+Fish,freezer,50,45,Expired
+Chicken,freezer,5,45,Fresh
+Chicken,freezer,25,45,Fresh
+Chicken,freezer,40,45,Expiring Soon
+Chicken,freezer,50,45,Expired
+Meat,freezer,7,60,Fresh
+Meat,freezer,30,60,Fresh
+Meat,freezer,50,60,Expiring Soon
+Meat,freezer,70,60,Expired
+Bread,room_temperature,1,3,Fresh
+Bread,room_temperature,2,3,Fresh
+Bread,room_temperature,3,3,Expiring Soon
+Bread,room_temperature,5,3,Expired
+Rice,room_temperature,30,365,Fresh
+Rice,room_temperature,100,365,Fresh
+Rice,room_temperature,300,365,Expiring Soon
+Rice,room_temperature,400,365,Expired
+Pasta,room_temperature,20,365,Fresh
+Pasta,room_temperature,100,365,Fresh
+Pasta,room_temperature,300,365,Expiring Soon
+Pasta,room_temperature,400,365,Expired
+Oil,room_temperature,50,730,Fresh
+Oil,room_temperature,200,730,Fresh
+Oil,room_temperature,600,730,Expiring Soon
+Oil,room_temperature,800,730,Expired
+Honey,room_temperature,100,1095,Fresh
+Honey,room_temperature,300,1095,Fresh
+Honey,room_temperature,900,1095,Expiring Soon
+Honey,room_temperature,1200,1095,Expired
+Eggs,fridge,3,21,Fresh
+Eggs,fridge,10,21,Fresh
+Eggs,fridge,18,21,Expiring Soon
+Eggs,fridge,25,21,Expired
+Mushroom,fridge,2,7,Fresh
+Mushroom,fridge,4,7,Fresh
+Mushroom,fridge,6,7,Expiring Soon
+Mushroom,fridge,9,7,Expired
+Curd,fridge,3,14,Fresh
+Curd,fridge,8,14,Fresh
+Curd,fridge,12,14,Expiring Soon
+Curd,fridge,16,14,Expired
+Beverages,fridge,10,30,Fresh
+Beverages,fridge,18,30,Fresh
+Beverages,fridge,25,30,Expiring Soon
+Beverages,fridge,35,30,Expired
+Ice-cream,freezer,15,90,Fresh
+Ice-cream,freezer,40,90,Fresh
+Ice-cream,freezer,75,90,Expiring Soon
+Ice-cream,freezer,100,90,Expired

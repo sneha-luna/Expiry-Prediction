@@ -1,0 +1,11 @@
+Django>=5.2
+djangorestframework
+djangorestframework-simplejwt
+django-cors-headers
+scikit-learn
+pandas
+numpy
+twilio
+razorpay
+requests
+python-dotenv
